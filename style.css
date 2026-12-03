@@ -175,3 +175,10 @@ table.cmp td { padding: 8px; border-top: 1px solid var(--line); vertical-align: 
 .nav-center .lbl.off { color: #9A8B7A; }
 .back-top { font-size: 15px; padding: 12px 0 8px; }
 .back-top a { color: var(--ink); }
+/* 加微信悬浮条（真假分辨页，固定在底部导航上方） */
+.wx-sticky { position: fixed; left: 0; right: 0; bottom: 72px; z-index: 11; background: var(--gold); color: var(--ink); }
+.wx-sticky .inner { max-width: 680px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.wx-sticky .t { flex: 1; min-width: 0; }
+.wx-sticky .t b { font-size: 14px; display: block; }
+.wx-sticky .t span { font-size: 11px; opacity: .85; }
+.wx-sticky .btn { flex-shrink: 0; background: var(--ink); color: var(--gold-light); font-size: 13px; font-weight: bold; padding: 8px 14px; border-radius: 20px; }
